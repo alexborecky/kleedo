@@ -1,0 +1,83 @@
+# Whisper IVR System Scripts
+# Centralized location for all AI responses and voice prompts
+
+scripts:
+  # Voice Call Scripts
+  voice_calls:
+    welcome:
+      cs: "Dobrý den! Vítejte v naší ordinaci. Jak vám mohu pomoci?"
+      en: "Hello! Welcome to our clinic. How can I help you?"
+    
+    appointment_instruction:
+      cs: "Pro objednání řekněte 'objednat' nebo 'appointment'."
+      en: "To make an appointment, say 'appointment' or 'book'."
+    
+    try_again:
+      cs: "Prosím zkuste to znovu."
+      en: "Please try again."
+    
+    appointment_detected:
+      cs: "Rozumím, že se chcete objednat. Zjišťuji volné termíny..."
+      en: "I understand you want to make an appointment. Checking available slots..."
+    
+    calendar_unavailable:
+      cs: "Momentálně nemám přístup k kalendáři. Prosím zavolejte na recepci."
+      en: "I don't have access to the calendar right now. Please call reception."
+    
+    speech_heard:
+      cs: "Řekli jste: {text}. Pro objednání řekněte 'objednat'."
+      en: "You said: {text}. To make an appointment, say 'appointment'."
+    
+    no_speech:
+      cs: "Neslyšela jsem vás. Prosím zkuste to znovu."
+      en: "I didn't hear you. Please try again."
+    
+    error_fallback:
+      cs: "Omlouvám se za chybu. Prosím zavolejte na recepci."
+      en: "I'm sorry for the error. Please call reception."
+
+  # WhatsApp Scripts
+  whatsapp:
+    appointment_request:
+      cs: "Dobrý den! Rozumím, že se chcete objednat. Jaký typ vyšetření potřebujete? (např. dentální hygiena, preventivní prohlídka, ošetření zubů)"
+      en: "Hello! I understand you want to make an appointment. What type of examination do you need? (e.g., dental hygiene, preventive checkup, dental treatment)"
+    
+    generic_response:
+      cs: "Dobrý den! Rozumím, že se chcete objednat. Vaše zpráva: '{message}'. Jaký typ vyšetření potřebujete?"
+      en: "Hello! I understand you want to make an appointment. Your message: '{message}'. What type of examination do you need?"
+    
+    cancellation_not_supported:
+      cs: "Omlouvám se, ale zrušení termínů přes WhatsApp zatím není podporováno. Prosím zavolejte na recepci."
+      en: "I'm sorry, but canceling appointments via WhatsApp is not supported yet. Please call reception."
+
+  # Error Messages
+  errors:
+    general_error:
+      cs: "Omlouvám se, ale došlo k chybě. Prosím zkuste to znovu."
+      en: "I'm sorry, but there was an error. Please try again."
+    
+    configuration_error:
+      cs: "Omlouvám se, ale došlo k chybě při načítání konfigurace. Prosím zavolejte na recepci."
+      en: "I'm sorry, but there was an error loading configuration. Please call reception."
+    
+    calendar_error:
+      cs: "Omlouvám se, ale nemohu přistoupit k kalendáři. Prosím zavolejte na recepci."
+      en: "I'm sorry, but I cannot access the calendar. Please call reception."
+
+  # Business Management Scripts
+  business:
+    service_updated:
+      cs: "Služba byla úspěšně aktualizována."
+      en: "Service was successfully updated."
+    
+    service_deleted:
+      cs: "Služba byla úspěšně smazána."
+      en: "Service was successfully deleted."
+    
+    business_switched:
+      cs: "Obchod byl úspěšně přepnut."
+      en: "Business was successfully switched."
+    
+    settings_saved:
+      cs: "Nastavení bylo úspěšně uloženo."
+      en: "Settings were successfully saved."

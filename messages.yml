@@ -1,0 +1,29 @@
+sms:
+  booking:
+    cs-CZ: |
+      Potvrzujeme Váš termín na {when}. Den předem Vám ještě pošleme připomínku. Hezký den!
+    en-US: |
+      Your appointment is booked for {when}. We'll send you a reminder the day before. Have a nice day!
+  appointment:
+    cs-CZ: |
+      Na prohlídku můžete dorazit kterýkoliv pracovní den mezi 9:00 a 14:00. Paní doktorka vás vyšetří.
+      Už nechcete trávit čas telefonováním? 📞 Stáhněte si naší aplikaci a vyřiďte všechny své požadavky bleskovou rychlostí 👉 https://google.com
+    en-US: "Thank you for your appointment request. We'll be in touch."
+  prescription:
+    cs-CZ: |
+      ABCD EFGH 12KL je identifikátor vašeho eReceptu vystaveného dne {today} a je platný do {expiry}.  
+      QR kód: https://www.dropbox.com/...  
+      Už nechcete trávit čas telefonováním? 📞 Stáhněte si naší aplikaci 👉 https://google.com
+    en-US: |
+      Your prescription (ID ABCD EFGH 12KL) was issued on {today} and is valid until {expiry}.  
+      QR code: https://www.dropbox.com/...  
+      Don't waste time calling—get our app 👉 https://google.com
+  specialist:
+    cs-CZ: "Vaše žádost o specialistu byla přijata. Ozveme se vám."
+    en-US: "Your specialist request has been received. We'll follow up shortly."
+  procedure:
+    cs-CZ: "Vaše žádost o vyšetření byla přijata. Ozveme se vám."
+    en-US: "Your procedure request has been received. We'll be in touch."
+  processing:
+    cs-CZ: "Váš požadavek zpracováváme. Ozveme se vám."
+    en-US: "We're processing your request right now. We'll be back to you shortly."

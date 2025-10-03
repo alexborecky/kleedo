@@ -1,0 +1,42 @@
+slot_types:
+  working_hours:
+    mon: ["09:00", "17:00"]
+    tue: ["09:00", "17:00"]
+    wed: ["09:00", "17:00"]
+    thu: ["09:00", "17:00"]
+    fri: ["09:00", "17:00"]
+    sat: ["09:00", "13:00"]
+    sun: []
+  timezone: Europe/Prague
+  turnover_time: 5
+  service_types:
+    basic_hygiene:
+      name_cs: "Dentální hygiena"
+      name_en: "Dental Hygiene"
+      duration: 55
+      calendar_title_cs: "Zubní ordinace — Dentální hygiena"
+      calendar_title_en: "Dentist — Dental Hygiene"
+    prevention_checkup:
+      name_cs: "Preventivní prohlídka"
+      name_en: "Prevention Checkup"
+      duration: 25
+      calendar_title_cs: "Zubní ordinace — Preventivní prohlídka"
+      calendar_title_en: "Dentist — Prevention Checkup"
+    filling:
+      name_cs: "Plomba"
+      name_en: "Filling"
+      duration: 85
+      calendar_title_cs: "Zubní ordinace — Plomba"
+      calendar_title_en: "Dentist — Filling"
+    root_canal:
+      name_cs: "Ošetření kořenových kanálků"
+      name_en: "Root Canal Treatment"
+      duration: 115
+      calendar_title_cs: "Zubní ordinace — Ošetření kořenových kanálků"
+      calendar_title_en: "Dentist — Root Canal Treatment"
+    extraction:
+      name_cs: "Extrakce zubu"
+      name_en: "Tooth Extraction"
+      duration: 15
+      calendar_title_cs: "Zubní ordinace — Extrakce zubu"
+      calendar_title_en: "Dentist — Tooth Extraction"

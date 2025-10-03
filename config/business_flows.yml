@@ -1,0 +1,94 @@
+# Business Flow Configuration
+# This file defines the appointment booking flow for different business types
+
+business_flows:
+  dental:
+    name: "Dental Practice"
+    appointment_types:
+      - key: "basic_hygiene"
+        display_name_cs: "Dentální hygiena"
+        display_name_en: "Dental Hygiene"
+        keywords_cs: ["hygiena", "hygienu", "čištění", "čištění", "zubní hygiena", "zubní hygienu", "dentální hygiena", "dentální hygienu"]
+        keywords_en: ["hygiene", "cleaning", "dental hygiene", "teeth cleaning"]
+      - key: "prevention_checkup"
+        display_name_cs: "Preventivní prohlídka"
+        display_name_en: "Prevention Checkup"
+        keywords_cs: ["prohlídka", "prohlídku", "preventivní", "kontrola", "kontrolu", "vyšetření", "vyšetření"]
+        keywords_en: ["checkup", "prevention", "examination", "inspection"]
+      - key: "filling"
+        display_name_cs: "Plomba"
+        display_name_en: "Filling"
+        keywords_cs: ["plomba", "plombu", "kavita", "kavitu", "díra", "díru", "oprava", "opravu"]
+        keywords_en: ["filling", "cavity", "hole", "repair"]
+      - key: "root_canal"
+        display_name_cs: "Ošetření kořenových kanálků"
+        display_name_en: "Root Canal Treatment"
+        keywords_cs: ["kořenový kanálek", "kořenové kanálky", "endodoncie", "kořenový", "kanálek"]
+        keywords_en: ["root canal", "endodontics", "root treatment"]
+      - key: "extraction"
+        display_name_cs: "Extrakce zubu"
+        display_name_en: "Tooth Extraction"
+        keywords_cs: ["extrakce", "extrakci", "vytržení", "vytržení", "vytažení", "vytažení", "odstranění", "odstranění"]
+        keywords_en: ["extraction", "removal", "pulling", "taking out"]
+    
+    flow_steps:
+      - step: "greeting"
+        type: "detect_language"
+        next: "appointment_type_detection"
+      
+      - step: "appointment_type_detection"
+        type: "detect_or_ask"
+        detection_method: "keyword_matching"
+        if_detected: "offer_slots"
+        if_not_detected: "ask_appointment_type"
+      
+      - step: "ask_appointment_type"
+        type: "present_options"
+        format: "numbered_list"
+        next: "wait_for_selection"
+      
+      - step: "wait_for_selection"
+        type: "process_selection"
+        selection_types: ["number", "date", "day", "appointment_type"]
+        next: "offer_slots"
+      
+      - step: "offer_slots"
+        type: "show_available_slots"
+        max_slots: 3
+        next: "wait_for_slot_selection"
+      
+      - step: "wait_for_slot_selection"
+        type: "process_slot_selection"
+        selection_types: ["slot_number", "date", "day", "more_options"]
+        if_slot_selected: "confirm_booking"
+        if_more_options: "offer_more_options"
+        if_day_preference: "offer_day_preferences"
+      
+      - step: "offer_more_options"
+        type: "show_next_slots"
+        max_slots: 3
+        next: "wait_for_slot_selection"
+      
+      - step: "offer_day_preferences"
+        type: "show_day_options"
+        next: "wait_for_day_selection"
+      
+      - step: "confirm_booking"
+        type: "confirm_selection"
+        format: "DD.MM. at HH:MM"
+        next: "end"
+      
+      - step: "end"
+        type: "goodbye"
+        message: "Thank you for your appointment"
+
+  # Template for other business types
+  # massage:
+  #   name: "Massage Therapy"
+  #   appointment_types:
+  #     - key: "swedish_massage"
+  #       display_name_cs: "Švédská masáž"
+  #       display_name_en: "Swedish Massage"
+  #       keywords_cs: ["švédská", "masáž", "relaxační"]
+  #       keywords_en: ["swedish", "massage", "relaxation"]
+  #   flow_steps: # Same structure as dental

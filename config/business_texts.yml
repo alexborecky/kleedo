@@ -1,0 +1,60 @@
+# Business Text Configuration
+# This file contains all text responses in multiple languages for different business types
+
+business_texts:
+  dental:
+    name: "Dental Practice"
+    language_detection:
+      cs_keywords: ["rád", "bych", "se", "objednat", "schůzku", "termín", "zubní", "ordinace"]
+      en_keywords: ["would", "like", "to", "book", "appointment", "schedule", "dental", "office"]
+    
+    responses:
+      cs:
+        greeting: "Vítejte v naší zubní ordinaci. Jak vám mohu pomoci?"
+        appointment_type_question: "Jaký typ schůzky hledáte?"
+        appointment_type_list_header: "Vyberte si typ schůzky:"
+        appointment_type_list_item: "{number}. {type_name}"
+        no_appointment_type_detected: "Nepodařilo se mi rozpoznat typ schůzky. Prosím vyberte z nabídky:"
+        slots_question: "Vidím volné termíny pro {appointment_type}:"
+        slot_item: "{number}. {date_time}"
+        slot_selection_prompt: "Řekněte mi prosím, který termín vám vyhovuje, nebo napište 'více možností' pro další termíny."
+        more_options_prompt: "Zde jsou další volné termíny:"
+        day_preference_question: "Jaké dny vám vyhovují? Můžete vybrat více dní."
+        day_options: "Dostupné dny: 1. Pondělí, 2. Úterý, 3. Středa, 4. Čtvrtek, 5. Pátek, 6. Sobota"
+        confirmation: "Vybrali jste {date} v {time}. Vaše schůzka je rezervována."
+        goodbye: "Děkujeme za vaši objednávku. Na viděnou!"
+        error_no_slots: "Omlouvám se, ale momentálně nemám žádné volné termíny. Zkuste to prosím později nebo zavolejte na recepci."
+        error_invalid_selection: "Nerozumím vašemu výběru. Prosím zkuste to znovu."
+        
+      en:
+        greeting: "Welcome to our dental office. How can I help you?"
+        appointment_type_question: "What type of appointment are you seeking?"
+        appointment_type_list_header: "Available appointment types:"
+        appointment_type_list_item: "{number}. {type_name}"
+        no_appointment_type_detected: "I couldn't detect the appointment type. Please choose from the options:"
+        slots_question: "I see available slots for {appointment_type}:"
+        slot_item: "{number}. {date_time}"
+        slot_selection_prompt: "Please tell me which time works for you, or write 'more options' for additional times."
+        more_options_prompt: "Here are more available slots:"
+        day_preference_question: "What days work for you? You can select multiple days."
+        day_options: "Available days: 1. Monday, 2. Tuesday, 3. Wednesday, 4. Thursday, 5. Friday, 6. Saturday"
+        confirmation: "You selected {date} at {time}. Your appointment is booked."
+        goodbye: "Thank you for your appointment. See you soon!"
+        error_no_slots: "I'm sorry, but I don't have any available slots right now. Please try later or call reception."
+        error_invalid_selection: "I don't understand your selection. Please try again."
+
+  # Template for other business types
+  # massage:
+  #   name: "Massage Therapy"
+  #   language_detection:
+  #     cs_keywords: ["masáž", "terapie", "relaxace", "wellness"]
+  #     en_keywords: ["massage", "therapy", "relaxation", "wellness"]
+  #   responses:
+  #     cs:
+  #       greeting: "Vítejte v našem wellness centru. Jak vám mohu pomoci?"
+  #       appointment_type_question: "Jaký typ masáže hledáte?"
+  #       # ... more responses
+  #     en:
+  #       greeting: "Welcome to our wellness center. How can I help you?"
+  #       appointment_type_question: "What type of massage are you seeking?"
+  #       # ... more responses

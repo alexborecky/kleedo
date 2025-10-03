@@ -1,0 +1,122 @@
+business_info:
+  address: Václavská 25, Praha 1
+  business_type: beauty
+  description: Premium hair salon offering cuts, coloring, and styling
+  email: info@eleganthair.cz
+  name: Elegant Hair Studio
+  phone: '+420123456789'
+  website: https://eleganthair.cz
+business_rules:
+  cancellation_policy_hours: 24
+  deposit_required: false
+  max_advance_booking_days: 60
+  max_preferred_days: 3
+  max_slots_per_day: 20
+  max_total_slots_displayed: 6
+  min_gap_between_slots: 20
+  no_show_fee: 500
+  online_payment: true
+  slot_consolidation: true
+  slots_per_preferred_day: 2
+custom_settings:
+  service_types:
+    consultation:
+      calendar_title_cs: Elegant Hair — Konzultace
+      calendar_title_en: Elegant Hair — Consultation
+      duration: 30
+      name_cs: Konzultace
+      name_en: Consultation
+      price: 300
+    hair_coloring:
+      calendar_title_cs: ''
+      calendar_title_en: ''
+      duration: 180
+      name_cs: Barvení vlasů
+      name_en: Hair Coloring
+    hair_extensions:
+      calendar_title_cs: Elegant Hair — Prodloužení vlasů
+      calendar_title_en: Elegant Hair — Hair Extensions
+      duration: 180
+      name_cs: Prodloužení vlasů
+      name_en: Hair Extensions
+      price: 5000
+    hair_styling:
+      calendar_title_cs: Elegant Hair — Účes
+      calendar_title_en: Elegant Hair — Hair Styling
+      duration: 60
+      name_cs: Účes
+      name_en: Hair Styling
+      price: 1200
+    haircut:
+      calendar_title_cs: Elegant Hair — Střih vlasů
+      calendar_title_en: Elegant Hair — Haircut
+      duration: 45
+      name_cs: Střih vlasů
+      name_en: Haircut
+      price: 800
+  timezone: Europe/Prague
+  turnover_time: 20
+  working_hours:
+    friday:
+    - 09:00
+    - '19:00'
+    monday:
+    - 09:00
+    - '19:00'
+    saturday:
+    - 09:00
+    - '17:00'
+    sunday: []
+    thursday:
+    - 09:00
+    - '19:00'
+    tuesday:
+    - 09:00
+    - '19:00'
+    wednesday:
+    - 09:00
+    - '19:00'
+holidays:
+- date: '2025-12-24'
+  reason: Christmas Eve
+- date: '2025-12-25'
+  reason: Christmas Day
+- date: '2025-12-26'
+  reason: Boxing Day
+- date: '2026-01-01'
+  reason: New Year's Day
+staff:
+  stylists:
+  - name: Anna Nováková
+    specialties:
+    - haircut
+    - hair_coloring
+    - hair_styling
+    working_days:
+    - monday
+    - tuesday
+    - wednesday
+    - thursday
+    - friday
+    - saturday
+  - name: Petr Svoboda
+    specialties:
+    - haircut
+    - hair_styling
+    - hair_extensions
+    working_days:
+    - monday
+    - tuesday
+    - wednesday
+    - thursday
+    - friday
+  - name: Marie Černá
+    specialties:
+    - hair_coloring
+    - consultation
+    working_days:
+    - tuesday
+    - wednesday
+    - thursday
+    - friday
+    - saturday

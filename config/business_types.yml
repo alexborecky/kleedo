@@ -1,0 +1,220 @@
+# Business Types Configuration
+# This file defines different types of businesses and their default configurations
+
+business_types:
+  # Dental/Medical Services
+  dental:
+    name: "Dental Practice"
+    description: "Dental clinics, orthodontists, oral surgeons"
+    default_duration: 30
+    service_types:
+      dental_hygiene:
+        name_cs: "Dentální hygiena"
+        name_en: "Dental Hygiene"
+        duration: 45
+        calendar_title_cs: "Zubní ordinace — Dentální hygiena"
+        calendar_title_en: "Dentist — Dental Hygiene"
+      prevention_checkup:
+        name_cs: "Preventivní prohlídka"
+        name_en: "Prevention Checkup"
+        duration: 30
+        calendar_title_cs: "Zubní ordinace — Preventivní prohlídka"
+        calendar_title_en: "Dentist — Prevention Checkup"
+      filling:
+        name_cs: "Plomba"
+        name_en: "Filling"
+        duration: 45
+        calendar_title_cs: "Zubní ordinace — Plomba"
+        calendar_title_en: "Dentist — Filling"
+      root_canal:
+        name_cs: "Ošetření kořenových kanálků"
+        name_en: "Root Canal Treatment"
+        duration: 90
+        calendar_title_cs: "Zubní ordinace — Ošetření kořenových kanálků"
+        calendar_title_en: "Dentist — Root Canal Treatment"
+      extraction:
+        name_cs: "Extrakce zubu"
+        name_en: "Tooth Extraction"
+        duration: 60
+        calendar_title_cs: "Zubní ordinace — Extrakce zubu"
+        calendar_title_en: "Dentist — Tooth Extraction"
+    default_working_hours:
+      monday: ["09:00", "17:00"]
+      tuesday: ["09:00", "17:00"]
+      wednesday: ["09:00", "17:00"]
+      thursday: ["09:00", "17:00"]
+      friday: ["09:00", "17:00"]
+      saturday: ["09:00", "13:00"]
+      sunday: []
+    default_timezone: "Europe/Prague"
+    turnover_time: 20
+
+  # Beauty & Personal Care
+  beauty:
+    name: "Beauty Salon"
+    description: "Hair salons, nail salons, beauty treatments"
+    default_duration: 60
+    service_types:
+      haircut:
+        name_cs: "Střih vlasů"
+        name_en: "Haircut"
+        duration: 45
+        calendar_title_cs: "Kadeřnictví — Střih vlasů"
+        calendar_title_en: "Hair Salon — Haircut"
+      hair_coloring:
+        name_cs: "Barvení vlasů"
+        name_en: "Hair Coloring"
+        duration: 120
+        calendar_title_cs: "Kadeřnictví — Barvení vlasů"
+        calendar_title_en: "Hair Salon — Hair Coloring"
+      hair_styling:
+        name_cs: "Účes"
+        name_en: "Hair Styling"
+        duration: 60
+        calendar_title_cs: "Kadeřnictví — Účes"
+        calendar_title_en: "Hair Salon — Hair Styling"
+      manicure:
+        name_cs: "Manikúra"
+        name_en: "Manicure"
+        duration: 45
+        calendar_title_cs: "Manikúra — Manikúra"
+        calendar_title_en: "Nail Salon — Manicure"
+      pedicure:
+        name_cs: "Pedikúra"
+        name_en: "Pedicure"
+        duration: 60
+        calendar_title_cs: "Pedikúra — Pedikúra"
+        calendar_title_en: "Nail Salon — Pedicure"
+      facial:
+        name_cs: "Pleťová péče"
+        name_en: "Facial Treatment"
+        duration: 75
+        calendar_title_cs: "Kosmetika — Pleťová péče"
+        calendar_title_en: "Beauty Salon — Facial Treatment"
+    default_working_hours:
+      monday: ["09:00", "18:00"]
+      tuesday: ["09:00", "18:00"]
+      wednesday: ["09:00", "18:00"]
+      thursday: ["09:00", "18:00"]
+      friday: ["09:00", "18:00"]
+      saturday: ["09:00", "16:00"]
+      sunday: []
+    default_timezone: "Europe/Prague"
+    turnover_time: 15
+
+  # Medical & Healthcare
+  medical:
+    name: "Medical Practice"
+    description: "Private clinics, specialists, therapists"
+    default_duration: 30
+    service_types:
+      consultation:
+        name_cs: "Konzultace"
+        name_en: "Consultation"
+        duration: 30
+        calendar_title_cs: "Lékařská ordinace — Konzultace"
+        calendar_title_en: "Medical Practice — Consultation"
+      examination:
+        name_cs: "Vyšetření"
+        name_en: "Examination"
+        duration: 45
+        calendar_title_cs: "Lékařská ordinace — Vyšetření"
+        calendar_title_en: "Medical Practice — Examination"
+      therapy:
+        name_cs: "Terapie"
+        name_en: "Therapy"
+        duration: 60
+        calendar_title_cs: "Lékařská ordinace — Terapie"
+        calendar_title_en: "Medical Practice — Therapy"
+      follow_up:
+        name_cs: "Kontrola"
+        name_en: "Follow-up"
+        duration: 20
+        calendar_title_cs: "Lékařská ordinace — Kontrola"
+        calendar_title_en: "Medical Practice — Follow-up"
+    default_working_hours:
+      monday: ["08:00", "16:00"]
+      tuesday: ["08:00", "16:00"]
+      wednesday: ["08:00", "16:00"]
+      thursday: ["08:00", "16:00"]
+      friday: ["08:00", "16:00"]
+      saturday: []
+      sunday: []
+    default_timezone: "Europe/Prague"
+    turnover_time: 15
+
+  # Fitness & Wellness
+  fitness:
+    name: "Fitness & Wellness"
+    description: "Personal trainers, yoga studios, massage therapists"
+    default_duration: 60
+    service_types:
+      personal_training:
+        name_cs: "Osobní trénink"
+        name_en: "Personal Training"
+        duration: 60
+        calendar_title_cs: "Fitness — Osobní trénink"
+        calendar_title_en: "Fitness — Personal Training"
+      yoga_session:
+        name_cs: "Jógová lekce"
+        name_en: "Yoga Session"
+        duration: 75
+        calendar_title_cs: "Jóga — Jógová lekce"
+        calendar_title_en: "Yoga — Yoga Session"
+      massage:
+        name_cs: "Masáž"
+        name_en: "Massage"
+        duration: 60
+        calendar_title_cs: "Wellness — Masáž"
+        calendar_title_en: "Wellness — Massage"
+      consultation:
+        name_cs: "Konzultace"
+        name_en: "Consultation"
+        duration: 30
+        calendar_title_cs: "Fitness — Konzultace"
+        calendar_title_en: "Fitness — Consultation"
+    default_working_hours:
+      monday: ["07:00", "20:00"]
+      tuesday: ["07:00", "20:00"]
+      wednesday: ["07:00", "20:00"]
+      thursday: ["07:00", "20:00"]
+      friday: ["07:00", "20:00"]
+      saturday: ["08:00", "16:00"]
+      sunday: ["08:00", "14:00"]
+    default_timezone: "Europe/Prague"
+    turnover_time: 10
+
+  # Professional Services
+  professional:
+    name: "Professional Services"
+    description: "Lawyers, accountants, consultants"
+    default_duration: 60
+    service_types:
+      consultation:
+        name_cs: "Konzultace"
+        name_en: "Consultation"
+        duration: 60
+        calendar_title_cs: "Profesionální služby — Konzultace"
+        calendar_title_en: "Professional Services — Consultation"
+      meeting:
+        name_cs: "Schůzka"
+        name_en: "Meeting"
+        duration: 45
+        calendar_title_cs: "Profesionální služby — Schůzka"
+        calendar_title_en: "Professional Services — Meeting"
+      review:
+        name_cs: "Přezkoumání"
+        name_en: "Review"
+        duration: 90
+        calendar_title_cs: "Profesionální služby — Přezkoumání"
+        calendar_title_en: "Professional Services — Review"
+    default_working_hours:
+      monday: ["09:00", "17:00"]
+      tuesday: ["09:00", "17:00"]
+      wednesday: ["09:00", "17:00"]
+      thursday: ["09:00", "17:00"]
+      friday: ["09:00", "17:00"]
+      saturday: []
+      sunday: []
+    default_timezone: "Europe/Prague"
+    turnover_time: 15
